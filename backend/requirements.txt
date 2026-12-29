@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+sqlalchemy
+alembic
+httpx
+pydantic
+langgraph
+networkx
+scikit-learn
+python-multipart
+argon2-cffi
+pyjwt
+pillow
+pytest
+psycopg[binary]
+ruff
